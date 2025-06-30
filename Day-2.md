@@ -1,0 +1,5 @@
+On day 2, we explored the practical applications of digital fabrication tools, focusing specifically on 3D printing and laser cutting. In the morning session, we studied the various types of 3D printing technologies and their respective use cases. Following this, we used Fusion 360 to design personalized stamp models, which were subsequently 3D printed.
+
+After the lunch break, we transitioned to laser cutting. We examined the underlying mechanisms of laser cutters, their advantages, and the range of materials they can process. We then created custom keychain designs, which were produced using the laser cutter.
+
+During the team session, we identified and addressed several design-related challenges. This involved refining dimensions and making strategic decisions to enhance the functionality and feasibility of our projects.
