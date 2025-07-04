@@ -1,0 +1,5 @@
+Today, we worked on assembly and finishing and compiling the code. After downloading all the libraries, we finished the first half of the code and started compiling it with the second half. During this, we faced some issues but were able to solve them. 
+
+Meanwhile, other team members worked on creating the CAD file for the second box which would be attached below the first one. This one would hold the ESP32, the Arduino Nano, and the camera. We measured all of these with a vernier caliper and designed our CAD file accordingly. Afterwards, we laser cut it and drilled holes to accommodate the camera and the USB. We then assembled everything and were done with our project physically. Unfortunately, the WiFi went out and we could not test the compiled code. 
+
+Additionally, we need external power to power the servo motors since the Arduino wasnt enough and having lost the adapter, could not test this either. 
